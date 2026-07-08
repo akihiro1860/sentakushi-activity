@@ -1,6 +1,8 @@
 node_modules
 dist
 dist-ssr
+.tsbuild
+*.tsbuildinfo
 *.local
 .vercel
 .DS_Store
